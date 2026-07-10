@@ -49,7 +49,8 @@ export default function HeroSlider() {
   }, []);
 
   return (
-    <section id="home"
+    <section
+      id="home"
       className="relative min-h-[620px] overflow-hidden bg-[#342035] md:min-h-[760px] lg:min-h-[calc(100vh-92px)]"
       dir="rtl"
     >
@@ -88,7 +89,11 @@ export default function HeroSlider() {
           <div key={`content-${activeSlide}`} className="animate-hero-content">
             <div className="mb-5 flex items-center justify-start gap-3">
               <span className="flex size-7 shrink-0 items-center justify-center">
-                <img src="/images/icons/white-rect.svg" alt="Hero Icon" className="h-5 w-5" />
+                <img
+                  src="/images/icons/white-rect.svg"
+                  alt="Hero Icon"
+                  className="h-5 w-5"
+                />
               </span>
 
               <p className="text-sm font-semibold md:text-base">
@@ -106,7 +111,9 @@ export default function HeroSlider() {
 
             <div className="mt-8 flex flex-wrap items-center justify-start gap-3">
               <a
-                href="#"
+                href="https://apps.apple.com/app/id6749721274"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="تحميل التطبيق من App Store"
                 className="group relative h-[50px] w-[150px] overflow-hidden rounded-md transition-transform duration-300 hover:-translate-y-1"
               >
@@ -120,7 +127,9 @@ export default function HeroSlider() {
               </a>
 
               <a
-                href="#"
+                href="https://play.google.com/store/apps/details?id=com.mycoufier.app"
+                target="_blank"
+                rel="noopener noreferrer"
                 aria-label="تحميل التطبيق من Google Play"
                 className="group relative h-[50px] w-[168px] overflow-hidden rounded-md transition-transform duration-300 hover:-translate-y-1"
               >

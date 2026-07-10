@@ -3,7 +3,11 @@ import Link from "next/link";
 
 export default function DownloadAppSection() {
   return (
-    <section id="app" dir="rtl" className="scroll-mt-28 bg-white px-4 py-16 md:px-8 lg:py-24">
+    <section
+      id="app"
+      dir="rtl"
+      className="scroll-mt-28 bg-white px-4 py-16 md:px-8 lg:py-24"
+    >
       <div className="mx-auto max-w-[1600px] ">
         {/* Heading */}
         <div className="text-center">
@@ -45,7 +49,9 @@ export default function DownloadAppSection() {
 
               <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                 <Link
-                  href="#"
+                  href="https://play.google.com/store/apps/details?id=com.mycoufier.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="تحميل التطبيق من Google Play"
                   className="relative h-[62px] w-[205px] transition-transform duration-300 hover:-translate-y-1 md:h-[74px] md:w-[245px]"
                 >
@@ -59,7 +65,9 @@ export default function DownloadAppSection() {
                 </Link>
 
                 <Link
-                  href="#"
+                  href="https://apps.apple.com/app/id6749721274"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="تحميل التطبيق من App Store"
                   className="relative h-[62px] w-[205px] transition-transform duration-300 hover:-translate-y-1 md:h-[74px] md:w-[245px]"
                 >

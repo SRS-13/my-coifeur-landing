@@ -91,9 +91,7 @@ export default function Footer() {
           <div className="grid grid-cols-1 gap-10 pt-[52px] text-center md:grid-cols-2 lg:grid-cols-3 lg:gap-5 lg:text-right">
             {/* Contact */}
             <div className="flex flex-col gap-[21px] text-white">
-              <strong className="text-[22px] leading-[1.4]">
-                تواصل معنا
-              </strong>
+              <strong className="text-[22px] leading-[1.4]">تواصل معنا</strong>
 
               <ul className="flex flex-col gap-3.5">
                 <li className="flex flex-col items-center gap-1 sm:flex-row sm:justify-center sm:gap-3.5 lg:justify-start">
@@ -136,7 +134,7 @@ export default function Footer() {
               <ul className="flex flex-col items-center gap-5 lg:items-start">
                 <li>
                   <a
-                    href="https://mycoifeur.chottu.link/mycoifeur"
+                    href="https://play.google.com/store/apps/details?id=com.mycoufier.app"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex w-fit transition-transform duration-300 hover:-translate-y-1"
@@ -152,7 +150,7 @@ export default function Footer() {
 
                 <li>
                   <a
-                    href="https://mycoifeur.chottu.link/mycoifeur"
+                    href="https://apps.apple.com/app/id6749721274"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex w-fit transition-transform duration-300 hover:-translate-y-1"
@@ -170,9 +168,7 @@ export default function Footer() {
 
             {/* Links */}
             <div className="flex flex-col gap-[21px] text-white md:col-span-2 lg:col-span-1">
-              <strong className="text-[22px] leading-[1.4]">
-                روابط هامة
-              </strong>
+              <strong className="text-[22px] leading-[1.4]">روابط هامة</strong>
 
               <ul className="flex flex-col gap-3.5">
                 <li>
