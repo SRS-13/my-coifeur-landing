@@ -39,7 +39,7 @@ export default function PrivacyPolicyPage() {
     <>
       <Header />
 
-      <main dir="rtl" className="bg-white px-4 py-14 md:px-8 lg:py-20">
+      <main id="top" dir="rtl" className="bg-white px-4 py-14 md:px-8 lg:py-20">
         <div className="mx-auto max-w-[1050px]">
           {/* Page title */}
           <div className="mb-8 text-center">

@@ -17,6 +17,9 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mycoifeur.com.sa"),
+  other: {
+    "facebook-domain-verification": "2tdveql2yc236cfzujaxyn3rca81jb",
+  },
   title: {
     default: "ماي كوفير | صالونك في بيتك",
     template: "%s | ماي كوفير",

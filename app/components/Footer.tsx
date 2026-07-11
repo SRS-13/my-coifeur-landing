@@ -209,7 +209,7 @@ export default function Footer() {
 
                 <li>
                   <Link
-                    href="/privacy-policy"
+                    href="/privacy-policy#top"
                     className="transition-colors hover:text-[#c36bc8]"
                   >
                     سياسة والخصوصية
