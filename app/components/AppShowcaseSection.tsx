@@ -55,7 +55,7 @@ export default function AppShowcaseSection() {
   return (
     <section id="gallery"
       dir="rtl"
-      className="scroll-mt-28 overflow-hidden container  bg-[#FFF9FF] px-5 py-16 md:px-10 lg:py-24"
+      className="scroll-mt-28 overflow-hidden  bg-[#FFF9FF] px-5 py-16 md:px-10 lg:py-24"
     >
       <div className="mx-auto max-w-[1600px]">
         {/* Heading */}

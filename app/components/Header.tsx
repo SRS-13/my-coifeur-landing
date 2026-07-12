@@ -10,6 +10,7 @@ const navItems = [
   { label: "خدماتنا", href: "/#services" },
   { label: "المعرض", href: "/#gallery" },
   { label: "حمل التطبيق", href: "/#app" },
+  { label: "انضمي إلى ماي كوفير", href: "/#join-my-coifeur" },
   { label: "إتصل بنا", href: "/#contact" },
 ];
 
